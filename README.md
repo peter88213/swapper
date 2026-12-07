@@ -1,8 +1,3 @@
-# ![Logo](docs/img/swap32.png) swapper
-
-An OpenOffice/LibreOffice Writer extension providing a macro that swaps two characters.
-
-
 ![Example](docs/img/swapping.png) 
 
 This extension installs a macro without any controls. 
